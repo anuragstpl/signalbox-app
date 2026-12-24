@@ -571,3 +571,5 @@ p {
   background: var(--accent);
 }
 
+.title-art { overflow: hidden; }
+.title-art > .art { height: 100%; }
