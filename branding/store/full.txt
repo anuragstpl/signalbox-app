@@ -1,0 +1,23 @@
+Signal Box is a railway puzzle game. You run the signal box at a busy junction. Trains roll in from the lines at the top, each coloured and numbered for its platform. Tap the points to switch them and steer every train home before it reaches the wrong platform.
+
+HOW IT WORKS
+• Each train shows the colour and number of its platform
+• Tap a set of points to switch it left or right
+• Get every train to its own platform: three wrong arrivals and the signal lamps go out
+• Plan ahead: the next train is already on its way
+
+JUNCTIONS THAT GET BUSIER
+• More platforms and more points at every junction
+• Faster traffic and trains that arrive closer together
+
+MORE WAYS TO PLAY
+• An endless night shift: how many trains can you bring home?
+• A daily timetable, the same for every player
+
+FREE, FAIR ADS
+• Free to play, with no in-app purchases
+• A small banner on menu screens only, never during a shift
+• Watch an optional video to relight a lamp or carry a spare into the next shift
+• An occasional full-screen ad between shifts, never in the first three
+
+Short shifts, perfect for a few minutes on the bus or the train. No account and no sign-up. Works offline. Your progress stays on your phone.
