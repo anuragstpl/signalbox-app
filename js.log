@@ -1,0 +1,7 @@
+"{\"banner\":\"64px\",\"top\":\"48.761906px\",\"text\":\"SIGNAL BOX\\n\\nThrow the points. Every train to its own platfor\"}"
+"{\"clock\":5.466666999999987,\"home\":0,\"wrong\":0,\"lamps\":3,\"next\":1,\"moving\":1,\"ended\":false,\"goal\":15}"
+"SHIFT REPORT \u00b7 ASHBY JUNCTION\n15 TRAINS HOME\n\nJunction cleared. The next one is busier.\n\n1:00\nshift length\n9\nswitches thrown\n0\nlamps lost\nJUNCTIONS WORKED\n1\nDone\n2\nNext\n3\nLocked\n4\nLocked\n\nNext: Brookfield, 3 platforms.\n\nWatch an ad: a spare lamp next shift\nNEXT SHIFT\nBack to the box"
+"SHIFT REPORT \u00b7 BROOKFIELD\n18 TRAINS HOME\n\nJunction cleared. The next one is busier.\n\n1:09\nshift length\n14\nswitches thrown\n0\nlamps lost\nJUNCTIONS WORKED\n1\nDone\n2\nDone\n3\nNext\n4\nLocked\n\nNext: Crossley Yard, 3 platforms.\n\nWatch an ad: a spare lamp next shift\nNEXT SHIFT\nBack to the box"
+"{\"clock\":13.516666000000077,\"home\":2,\"wrong\":0,\"lamps\":3,\"next\":3,\"moving\":1,\"ended\":false,\"goal\":0}"
+"{\"clock\":10.049985000000172,\"home\":2,\"wrong\":0,\"lamps\":3,\"next\":3,\"moving\":1,\"ended\":false,\"goal\":0}"
+{"bestEndless": 0, "bestRun": 18, "dailyBest": 0, "dailyTriesLeft": 1, "extraLamp": false, "level": 3, "name": "Crossley Yard", "nextName": "Dunmore", "stamps": [1, 2], "totalHome": 33}
